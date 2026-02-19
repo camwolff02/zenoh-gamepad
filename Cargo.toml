@@ -1,0 +1,8 @@
+[package]
+name = "zenoh-gamepad"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gilrs = "0.11.1"
+zenoh = "1.7.2"
