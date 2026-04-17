@@ -1,7 +1,14 @@
 use gilrs::{Gilrs, Button, Event};
+use zenoh;
+
+async fn main() {
+    let session = zenoh::open(zenoh::Config::default()).await.unwrap();
+    session.put("key/expression", "value").await.unwrap();
+    session.close().await.unwrap()
+}
 
 
-fn main() {
+fn _main() {
     let mut gilrs = Gilrs::new().unwrap();
 
     // Iterate over all connected gamepads
